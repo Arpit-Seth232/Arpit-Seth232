@@ -90,7 +90,7 @@
   <rect width="495" height="195" class="bg"/>
   
   <text x="22" y="28" class="title">📈 LeetCode Rating History</text>
-  <text x="22" y="46" class="sub-text">Current: <tspan class="badge-val">1790</tspan>  |  Peak: <tspan class="badge-val">1790</tspan>  |  Rank: <tspan class="badge-val">77,782</tspan></text>
+  <text x="22" y="46" class="sub-text">Current: <tspan class="badge-val">1790</tspan>  |  Peak: <tspan class="badge-val">1790</tspan>  |  Rank: <tspan class="badge-val">77,869</tspan></text>
   
   <line x1="45" y1="62" x2="450" y2="62" class="grid" />
   <line x1="45" y1="157" x2="450" y2="157" class="grid" />
@@ -105,9 +105,9 @@
   <circle cx="450.0" cy="66.8" r="4" class="latest-beacon" />
 
   <text x="247" y="180" text-anchor="middle" class="sub-text">
-    Total Solved: <tspan class="badge-val">679</tspan>  (
+    Total Solved: <tspan class="badge-val">680</tspan>  (
     <tspan class="easy">Easy: 241</tspan>  |  
     <tspan class="med">Med: 386</tspan>  |  
-    <tspan class="hard">Hard: 52</tspan> )
+    <tspan class="hard">Hard: 53</tspan> )
   </text>
 </svg>
