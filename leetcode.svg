@@ -105,9 +105,9 @@
   <circle cx="450.0" cy="66.8" r="4" class="latest-beacon" />
 
   <text x="247" y="180" text-anchor="middle" class="sub-text">
-    Total Solved: <tspan class="badge-val">688</tspan>  (
+    Total Solved: <tspan class="badge-val">690</tspan>  (
     <tspan class="easy">Easy: 242</tspan>  |  
-    <tspan class="med">Med: 392</tspan>  |  
-    <tspan class="hard">Hard: 54</tspan> )
+    <tspan class="med">Med: 393</tspan>  |  
+    <tspan class="hard">Hard: 55</tspan> )
   </text>
 </svg>
